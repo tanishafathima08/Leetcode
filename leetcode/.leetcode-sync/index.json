@@ -1,0 +1,26 @@
+{
+  "version": 5,
+  "problems": [
+    {
+      "problemId": "1",
+      "frontendId": "1",
+      "title": "Two Sum",
+      "titleSlug": "two-sum",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/two-sum/",
+      "lastSyncedAt": "2026-12-01T15:02:38.500Z",
+      "firstAcceptedDate": "2026-12-01",
+      "lastAcceptedDate": "2026-12-01",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0001_two_sum.java",
+          "lastAcceptedSourceId": "2207260684",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-01T15:02:38.500Z",
+          "firstAcceptedDate": "2026-12-01",
+          "lastAcceptedDate": "2026-12-01"
+        }
+      }
+    }
+  ]
+}
