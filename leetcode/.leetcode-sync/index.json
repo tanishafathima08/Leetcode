@@ -44,6 +44,27 @@
       }
     },
     {
+      "problemId": "283",
+      "frontendId": "283",
+      "title": "Move Zeroes",
+      "titleSlug": "move-zeroes",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/move-zeroes/",
+      "lastSyncedAt": "2026-12-04T13:46:13.441Z",
+      "firstAcceptedDate": "2026-12-04",
+      "lastAcceptedDate": "2026-12-04",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0283_move_zeroes.java",
+          "lastAcceptedSourceId": "2209367384",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-04T13:46:13.441Z",
+          "firstAcceptedDate": "2026-12-04",
+          "lastAcceptedDate": "2026-12-04"
+        }
+      }
+    },
+    {
       "problemId": "1791",
       "frontendId": "1672",
       "title": "Richest Customer Wealth",
