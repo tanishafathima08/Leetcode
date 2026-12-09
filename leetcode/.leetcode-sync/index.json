@@ -44,6 +44,27 @@
       }
     },
     {
+      "problemId": "34",
+      "frontendId": "34",
+      "title": "Find First and Last Position of Element in Sorted Array",
+      "titleSlug": "find-first-and-last-position-of-element-in-sorted-array",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+      "lastSyncedAt": "2026-12-09T15:32:22.353Z",
+      "firstAcceptedDate": "2026-12-09",
+      "lastAcceptedDate": "2026-12-09",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0034_find_first_and_last_position_of_element_in_sorted_array.java",
+          "lastAcceptedSourceId": "2213277170",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-09T15:32:22.353Z",
+          "firstAcceptedDate": "2026-12-09",
+          "lastAcceptedDate": "2026-12-09"
+        }
+      }
+    },
+    {
       "problemId": "283",
       "frontendId": "283",
       "title": "Move Zeroes",
