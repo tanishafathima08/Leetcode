@@ -44,6 +44,27 @@
       }
     },
     {
+      "problemId": "33",
+      "frontendId": "33",
+      "title": "Search in Rotated Sorted Array",
+      "titleSlug": "search-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "lastSyncedAt": "2026-12-10T15:06:24.396Z",
+      "firstAcceptedDate": "2026-12-10",
+      "lastAcceptedDate": "2026-12-10",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0033_search_in_rotated_sorted_array.java",
+          "lastAcceptedSourceId": "2214054311",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-10T15:06:24.396Z",
+          "firstAcceptedDate": "2026-12-10",
+          "lastAcceptedDate": "2026-12-10"
+        }
+      }
+    },
+    {
       "problemId": "34",
       "frontendId": "34",
       "title": "Find First and Last Position of Element in Sorted Array",
