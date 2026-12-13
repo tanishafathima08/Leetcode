@@ -3,6 +3,7 @@
 <!-- LEETCODE_TABLE_START -->
 | # | Title | Difficulty | Solved | Languages |
 | ---: | --- | --- | --- | --- |
+| 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | Medium | 2026-12-13 | [Java](java/0240_search_a_2d_matrix_ii.java) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | 2026-12-10 | [Java](java/0033_search_in_rotated_sorted_array.java) |
 | 852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | Medium | 2026-12-09 | [Java](java/0852_peak_index_in_a_mountain_array.java) |
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-09 | [Java](java/0034_find_first_and_last_position_of_element_in_sorted_array.java) |
