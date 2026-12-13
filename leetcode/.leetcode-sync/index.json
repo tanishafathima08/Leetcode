@@ -86,6 +86,27 @@
       }
     },
     {
+      "problemId": "74",
+      "frontendId": "74",
+      "title": "Search a 2D Matrix",
+      "titleSlug": "search-a-2d-matrix",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+      "lastSyncedAt": "2026-12-13T13:41:54.713Z",
+      "firstAcceptedDate": "2026-12-13",
+      "lastAcceptedDate": "2026-12-13",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0074_search_a_2d_matrix.java",
+          "lastAcceptedSourceId": "2216178522",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-13T13:41:54.713Z",
+          "firstAcceptedDate": "2026-12-13",
+          "lastAcceptedDate": "2026-12-13"
+        }
+      }
+    },
+    {
       "problemId": "240",
       "frontendId": "240",
       "title": "Search a 2D Matrix II",
