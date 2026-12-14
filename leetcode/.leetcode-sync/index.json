@@ -149,6 +149,27 @@
       }
     },
     {
+      "problemId": "292",
+      "frontendId": "292",
+      "title": "Nim Game",
+      "titleSlug": "nim-game",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/nim-game/",
+      "lastSyncedAt": "2026-12-14T05:07:31.787Z",
+      "firstAcceptedDate": "2026-12-14",
+      "lastAcceptedDate": "2026-12-14",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0292_nim_game.java",
+          "lastAcceptedSourceId": "2216577410",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-14T05:07:31.787Z",
+          "firstAcceptedDate": "2026-12-14",
+          "lastAcceptedDate": "2026-12-14"
+        }
+      }
+    },
+    {
       "problemId": "745",
       "frontendId": "744",
       "title": "Find Smallest Letter Greater Than Target",

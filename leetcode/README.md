@@ -3,6 +3,7 @@
 <!-- LEETCODE_TABLE_START -->
 | # | Title | Difficulty | Solved | Languages |
 | ---: | --- | --- | --- | --- |
+| 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | Easy | 2026-12-14 | [Java](java/0292_nim_game.java) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | 2026-12-13 | [Java](java/0074_search_a_2d_matrix.java) |
 | 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | Medium | 2026-12-13 | [Java](java/0240_search_a_2d_matrix_ii.java) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | 2026-12-10 | [Java](java/0033_search_in_rotated_sorted_array.java) |
