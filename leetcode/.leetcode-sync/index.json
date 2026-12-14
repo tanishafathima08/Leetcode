@@ -155,15 +155,15 @@
       "titleSlug": "nim-game",
       "difficulty": "Easy",
       "url": "https://leetcode.com/problems/nim-game/",
-      "lastSyncedAt": "2026-12-14T05:09:44.912Z",
+      "lastSyncedAt": "2026-12-14T05:23:09.673Z",
       "firstAcceptedDate": "2026-12-14",
       "lastAcceptedDate": "2026-12-14",
       "languages": {
         "java": {
           "solutionPath": "leetcode/java/0292_nim_game.java",
-          "lastAcceptedSourceId": "2216578639",
-          "solutionRevisionNumber": 3,
-          "lastSyncedAt": "2026-12-14T05:09:44.912Z",
+          "lastAcceptedSourceId": "2216587462",
+          "solutionRevisionNumber": 4,
+          "lastSyncedAt": "2026-12-14T05:23:09.673Z",
           "firstAcceptedDate": "2026-12-14",
           "lastAcceptedDate": "2026-12-14"
         }
