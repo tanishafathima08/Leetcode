@@ -233,6 +233,27 @@
       }
     },
     {
+      "problemId": "1448",
+      "frontendId": "1323",
+      "title": "Maximum 69 Number",
+      "titleSlug": "maximum-69-number",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/maximum-69-number/",
+      "lastSyncedAt": "2026-12-15T09:41:34.605Z",
+      "firstAcceptedDate": "2026-12-15",
+      "lastAcceptedDate": "2026-12-15",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/1323_maximum_69_number.java",
+          "lastAcceptedSourceId": "2217550265",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-15T09:41:34.605Z",
+          "firstAcceptedDate": "2026-12-15",
+          "lastAcceptedDate": "2026-12-15"
+        }
+      }
+    },
+    {
       "problemId": "1444",
       "frontendId": "1342",
       "title": "Number of Steps to Reduce a Number to Zero",

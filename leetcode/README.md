@@ -3,6 +3,7 @@
 <!-- LEETCODE_TABLE_START -->
 | # | Title | Difficulty | Solved | Languages |
 | ---: | --- | --- | --- | --- |
+| 1323 | [Maximum 69 Number](https://leetcode.com/problems/maximum-69-number/) | Easy | 2026-12-15 | [Java](java/1323_maximum_69_number.java) |
 | 1688 | [Count of Matches in Tournament](https://leetcode.com/problems/count-of-matches-in-tournament/) | Easy | 2026-12-15 | [Java](java/1688_count_of_matches_in_tournament.java) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | 2026-12-15 | [Java](java/1342_number_of_steps_to_reduce_a_number_to_zero.java) |
 | 2413 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | Easy | 2026-12-15 | [Java](java/2413_smallest_even_multiple.java) |
