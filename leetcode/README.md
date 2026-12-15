@@ -3,6 +3,7 @@
 <!-- LEETCODE_TABLE_START -->
 | # | Title | Difficulty | Solved | Languages |
 | ---: | --- | --- | --- | --- |
+| 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | 2026-12-15 | [Java](java/2520_count_the_digits_that_divide_a_number.java) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | 2026-12-15 | [Java](java/0009_palindrome_number.java) |
 | 1323 | [Maximum 69 Number](https://leetcode.com/problems/maximum-69-number/) | Easy | 2026-12-15 | [Java](java/1323_maximum_69_number.java) |
 | 1688 | [Count of Matches in Tournament](https://leetcode.com/problems/count-of-matches-in-tournament/) | Easy | 2026-12-15 | [Java](java/1688_count_of_matches_in_tournament.java) |

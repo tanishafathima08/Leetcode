@@ -357,6 +357,27 @@
           "lastAcceptedDate": "2026-12-15"
         }
       }
+    },
+    {
+      "problemId": "2608",
+      "frontendId": "2520",
+      "title": "Count the Digits That Divide a Number",
+      "titleSlug": "count-the-digits-that-divide-a-number",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/count-the-digits-that-divide-a-number/",
+      "lastSyncedAt": "2026-12-15T17:09:18.541Z",
+      "firstAcceptedDate": "2026-12-15",
+      "lastAcceptedDate": "2026-12-15",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/2520_count_the_digits_that_divide_a_number.java",
+          "lastAcceptedSourceId": "2217848553",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-15T17:09:18.541Z",
+          "firstAcceptedDate": "2026-12-15",
+          "lastAcceptedDate": "2026-12-15"
+        }
+      }
     }
   ]
 }
