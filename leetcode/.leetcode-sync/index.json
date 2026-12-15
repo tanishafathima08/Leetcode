@@ -233,6 +233,27 @@
       }
     },
     {
+      "problemId": "1444",
+      "frontendId": "1342",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "titleSlug": "number-of-steps-to-reduce-a-number-to-zero",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
+      "lastSyncedAt": "2026-12-15T04:23:13.587Z",
+      "firstAcceptedDate": "2026-12-15",
+      "lastAcceptedDate": "2026-12-15",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/1342_number_of_steps_to_reduce_a_number_to_zero.java",
+          "lastAcceptedSourceId": "2217315592",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-15T04:23:13.587Z",
+          "firstAcceptedDate": "2026-12-15",
+          "lastAcceptedDate": "2026-12-15"
+        }
+      }
+    },
+    {
       "problemId": "1791",
       "frontendId": "1672",
       "title": "Richest Customer Wealth",
