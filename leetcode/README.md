@@ -3,6 +3,7 @@
 <!-- LEETCODE_TABLE_START -->
 | # | Title | Difficulty | Solved | Languages |
 | ---: | --- | --- | --- | --- |
+| 1688 | [Count of Matches in Tournament](https://leetcode.com/problems/count-of-matches-in-tournament/) | Easy | 2026-12-15 | [Java](java/1688_count_of_matches_in_tournament.java) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | 2026-12-15 | [Java](java/1342_number_of_steps_to_reduce_a_number_to_zero.java) |
 | 2413 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | Easy | 2026-12-15 | [Java](java/2413_smallest_even_multiple.java) |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | 2026-12-14 | [Java](java/1281_subtract_the_product_and_sum_of_digits_of_an_integer.java) |
