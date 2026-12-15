@@ -3,6 +3,7 @@
 <!-- LEETCODE_TABLE_START -->
 | # | Title | Difficulty | Solved | Languages |
 | ---: | --- | --- | --- | --- |
+| 2413 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | Easy | 2026-12-15 | [Java](java/2413_smallest_even_multiple.java) |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | 2026-12-14 | [Java](java/1281_subtract_the_product_and_sum_of_digits_of_an_integer.java) |
 | 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | Easy | 2026-12-14 | [Java](java/0292_nim_game.java) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | 2026-12-13 | [Java](java/0074_search_a_2d_matrix.java) |

@@ -252,6 +252,27 @@
           "lastAcceptedDate": "2026-12-01"
         }
       }
+    },
+    {
+      "problemId": "2491",
+      "frontendId": "2413",
+      "title": "Smallest Even Multiple",
+      "titleSlug": "smallest-even-multiple",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/smallest-even-multiple/",
+      "lastSyncedAt": "2026-12-15T04:01:47.937Z",
+      "firstAcceptedDate": "2026-12-15",
+      "lastAcceptedDate": "2026-12-15",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/2413_smallest_even_multiple.java",
+          "lastAcceptedSourceId": "2217301400",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-15T04:01:47.937Z",
+          "firstAcceptedDate": "2026-12-15",
+          "lastAcceptedDate": "2026-12-15"
+        }
+      }
     }
   ]
 }
