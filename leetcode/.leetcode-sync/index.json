@@ -317,6 +317,27 @@
       }
     },
     {
+      "problemId": "1584",
+      "frontendId": "1491",
+      "title": "Average Salary Excluding the Minimum and Maximum Salary",
+      "titleSlug": "average-salary-excluding-the-minimum-and-maximum-salary",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/",
+      "lastSyncedAt": "2026-12-16T14:21:03.421Z",
+      "firstAcceptedDate": "2026-12-16",
+      "lastAcceptedDate": "2026-12-16",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/1491_average_salary_excluding_the_minimum_and_maximum_salary.java",
+          "lastAcceptedSourceId": "2218473033",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-16T14:21:03.421Z",
+          "firstAcceptedDate": "2026-12-16",
+          "lastAcceptedDate": "2026-12-16"
+        }
+      }
+    },
+    {
       "problemId": "1791",
       "frontendId": "1672",
       "title": "Richest Customer Wealth",
