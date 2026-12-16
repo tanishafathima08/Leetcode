@@ -3,6 +3,7 @@
 <!-- LEETCODE_TABLE_START -->
 | # | Title | Difficulty | Solved | Languages |
 | ---: | --- | --- | --- | --- |
+| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | 2026-12-16 | [Java](java/0485_max_consecutive_ones.java) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | 2026-12-15 | [Java](java/2520_count_the_digits_that_divide_a_number.java) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | 2026-12-15 | [Java](java/0009_palindrome_number.java) |
 | 1323 | [Maximum 69 Number](https://leetcode.com/problems/maximum-69-number/) | Easy | 2026-12-15 | [Java](java/1323_maximum_69_number.java) |

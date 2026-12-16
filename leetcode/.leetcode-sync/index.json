@@ -191,6 +191,27 @@
       }
     },
     {
+      "problemId": "485",
+      "frontendId": "485",
+      "title": "Max Consecutive Ones",
+      "titleSlug": "max-consecutive-ones",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/max-consecutive-ones/",
+      "lastSyncedAt": "2026-12-16T09:47:02.907Z",
+      "firstAcceptedDate": "2026-12-16",
+      "lastAcceptedDate": "2026-12-16",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0485_max_consecutive_ones.java",
+          "lastAcceptedSourceId": "2218316212",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-16T09:47:02.907Z",
+          "firstAcceptedDate": "2026-12-16",
+          "lastAcceptedDate": "2026-12-16"
+        }
+      }
+    },
+    {
       "problemId": "745",
       "frontendId": "744",
       "title": "Find Smallest Letter Greater Than Target",
