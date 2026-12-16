@@ -191,6 +191,27 @@
       }
     },
     {
+      "problemId": "344",
+      "frontendId": "344",
+      "title": "Reverse String",
+      "titleSlug": "reverse-string",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/reverse-string/",
+      "lastSyncedAt": "2026-12-16T14:53:12.753Z",
+      "firstAcceptedDate": "2026-12-16",
+      "lastAcceptedDate": "2026-12-16",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0344_reverse_string.java",
+          "lastAcceptedSourceId": "2218494583",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-16T14:53:12.753Z",
+          "firstAcceptedDate": "2026-12-16",
+          "lastAcceptedDate": "2026-12-16"
+        }
+      }
+    },
+    {
       "problemId": "485",
       "frontendId": "485",
       "title": "Max Consecutive Ones",

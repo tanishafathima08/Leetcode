@@ -3,6 +3,7 @@
 <!-- LEETCODE_TABLE_START -->
 | # | Title | Difficulty | Solved | Languages |
 | ---: | --- | --- | --- | --- |
+| 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | 2026-12-16 | [Java](java/0344_reverse_string.java) |
 | 1491 | [Average Salary Excluding the Minimum and Maximum Salary](https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/) | Easy | 2026-12-16 | [Java](java/1491_average_salary_excluding_the_minimum_and_maximum_salary.java) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | 2026-12-16 | [Java](java/0485_max_consecutive_ones.java) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | 2026-12-15 | [Java](java/2520_count_the_digits_that_divide_a_number.java) |
