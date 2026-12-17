@@ -275,6 +275,27 @@
       }
     },
     {
+      "problemId": "898",
+      "frontendId": "867",
+      "title": "Transpose Matrix",
+      "titleSlug": "transpose-matrix",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/transpose-matrix/",
+      "lastSyncedAt": "2026-12-17T09:54:50.054Z",
+      "firstAcceptedDate": "2026-12-17",
+      "lastAcceptedDate": "2026-12-17",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0867_transpose_matrix.java",
+          "lastAcceptedSourceId": "2219054058",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-17T09:54:50.054Z",
+          "firstAcceptedDate": "2026-12-17",
+          "lastAcceptedDate": "2026-12-17"
+        }
+      }
+    },
+    {
       "problemId": "1406",
       "frontendId": "1281",
       "title": "Subtract the Product and Sum of Digits of an Integer",

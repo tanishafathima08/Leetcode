@@ -3,6 +3,7 @@
 <!-- LEETCODE_TABLE_START -->
 | # | Title | Difficulty | Solved | Languages |
 | ---: | --- | --- | --- | --- |
+| 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | 2026-12-17 | [Java](java/0867_transpose_matrix.java) |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | 2026-12-17 | [Java](java/1572_matrix_diagonal_sum.java) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | 2026-12-16 | [Java](java/0344_reverse_string.java) |
 | 1491 | [Average Salary Excluding the Minimum and Maximum Salary](https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/) | Easy | 2026-12-16 | [Java](java/1491_average_salary_excluding_the_minimum_and_maximum_salary.java) |
