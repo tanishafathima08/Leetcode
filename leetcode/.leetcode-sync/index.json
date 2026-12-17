@@ -365,15 +365,15 @@
       "titleSlug": "matrix-diagonal-sum",
       "difficulty": "Easy",
       "url": "https://leetcode.com/problems/matrix-diagonal-sum/",
-      "lastSyncedAt": "2026-12-17T08:56:53.082Z",
+      "lastSyncedAt": "2026-12-17T09:26:29.724Z",
       "firstAcceptedDate": "2026-12-17",
       "lastAcceptedDate": "2026-12-17",
       "languages": {
         "java": {
           "solutionPath": "leetcode/java/1572_matrix_diagonal_sum.java",
-          "lastAcceptedSourceId": "2219011673",
-          "solutionRevisionNumber": 1,
-          "lastSyncedAt": "2026-12-17T08:56:53.082Z",
+          "lastAcceptedSourceId": "2219033986",
+          "solutionRevisionNumber": 2,
+          "lastSyncedAt": "2026-12-17T09:26:29.724Z",
           "firstAcceptedDate": "2026-12-17",
           "lastAcceptedDate": "2026-12-17"
         }
