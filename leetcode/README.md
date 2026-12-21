@@ -3,6 +3,7 @@
 <!-- LEETCODE_TABLE_START -->
 | # | Title | Difficulty | Solved | Languages |
 | ---: | --- | --- | --- | --- |
+| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | 2026-12-21 | [Java](java/0058_length_of_last_word.java) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | 2026-12-17 | [Java](java/0867_transpose_matrix.java) |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | 2026-12-17 | [Java](java/1572_matrix_diagonal_sum.java) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | 2026-12-16 | [Java](java/0344_reverse_string.java) |

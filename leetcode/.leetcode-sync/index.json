@@ -107,6 +107,27 @@
       }
     },
     {
+      "problemId": "58",
+      "frontendId": "58",
+      "title": "Length of Last Word",
+      "titleSlug": "length-of-last-word",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/length-of-last-word/",
+      "lastSyncedAt": "2026-12-21T16:32:59.036Z",
+      "firstAcceptedDate": "2026-12-21",
+      "lastAcceptedDate": "2026-12-21",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0058_length_of_last_word.java",
+          "lastAcceptedSourceId": "2222004578",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-21T16:32:59.036Z",
+          "firstAcceptedDate": "2026-12-21",
+          "lastAcceptedDate": "2026-12-21"
+        }
+      }
+    },
+    {
       "problemId": "74",
       "frontendId": "74",
       "title": "Search a 2D Matrix",
