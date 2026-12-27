@@ -233,6 +233,27 @@
       }
     },
     {
+      "problemId": "383",
+      "frontendId": "383",
+      "title": "Ransom Note",
+      "titleSlug": "ransom-note",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/ransom-note/",
+      "lastSyncedAt": "2026-12-27T16:59:31.710Z",
+      "firstAcceptedDate": "2026-12-27",
+      "lastAcceptedDate": "2026-12-27",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0383_ransom_note.java",
+          "lastAcceptedSourceId": "2226087812",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-27T16:59:31.710Z",
+          "firstAcceptedDate": "2026-12-27",
+          "lastAcceptedDate": "2026-12-27"
+        }
+      }
+    },
+    {
       "problemId": "485",
       "frontendId": "485",
       "title": "Max Consecutive Ones",
