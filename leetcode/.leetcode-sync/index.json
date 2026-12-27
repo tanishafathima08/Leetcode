@@ -170,6 +170,27 @@
       }
     },
     {
+      "problemId": "242",
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "titleSlug": "valid-anagram",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/valid-anagram/",
+      "lastSyncedAt": "2026-12-27T17:01:40.195Z",
+      "firstAcceptedDate": "2026-12-27",
+      "lastAcceptedDate": "2026-12-27",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0242_valid_anagram.java",
+          "lastAcceptedSourceId": "2226089274",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-27T17:01:40.195Z",
+          "firstAcceptedDate": "2026-12-27",
+          "lastAcceptedDate": "2026-12-27"
+        }
+      }
+    },
+    {
       "problemId": "283",
       "frontendId": "283",
       "title": "Move Zeroes",
