@@ -3,6 +3,7 @@
 <!-- LEETCODE_TABLE_START -->
 | # | Title | Difficulty | Solved | Languages |
 | ---: | --- | --- | --- | --- |
+| 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | Easy | 2026-12-27 | [Java](java/1832_check_if_the_sentence_is_pangram.java) |
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | 2026-12-27 | [Java](java/0771_jewels_and_stones.java) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | 2026-12-27 | [Java](java/0709_to_lower_case.java) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | 2026-12-27 | [Java](java/0242_valid_anagram.java) |

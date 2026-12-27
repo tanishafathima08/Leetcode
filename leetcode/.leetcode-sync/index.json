@@ -548,6 +548,27 @@
       }
     },
     {
+      "problemId": "1960",
+      "frontendId": "1832",
+      "title": "Check if the Sentence Is Pangram",
+      "titleSlug": "check-if-the-sentence-is-pangram",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/check-if-the-sentence-is-pangram/",
+      "lastSyncedAt": "2026-12-27T17:17:41.384Z",
+      "firstAcceptedDate": "2026-12-27",
+      "lastAcceptedDate": "2026-12-27",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/1832_check_if_the_sentence_is_pangram.java",
+          "lastAcceptedSourceId": "2226100804",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-27T17:17:41.384Z",
+          "firstAcceptedDate": "2026-12-27",
+          "lastAcceptedDate": "2026-12-27"
+        }
+      }
+    },
+    {
       "problemId": "2491",
       "frontendId": "2413",
       "title": "Smallest Even Multiple",
