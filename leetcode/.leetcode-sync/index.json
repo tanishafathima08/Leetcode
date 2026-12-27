@@ -338,6 +338,27 @@
       }
     },
     {
+      "problemId": "782",
+      "frontendId": "771",
+      "title": "Jewels and Stones",
+      "titleSlug": "jewels-and-stones",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/jewels-and-stones/",
+      "lastSyncedAt": "2026-12-27T17:13:42.987Z",
+      "firstAcceptedDate": "2026-12-27",
+      "lastAcceptedDate": "2026-12-27",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0771_jewels_and_stones.java",
+          "lastAcceptedSourceId": "2226098007",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-27T17:13:42.987Z",
+          "firstAcceptedDate": "2026-12-27",
+          "lastAcceptedDate": "2026-12-27"
+        }
+      }
+    },
+    {
       "problemId": "882",
       "frontendId": "852",
       "title": "Peak Index in a Mountain Array",
