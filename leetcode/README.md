@@ -3,6 +3,7 @@
 <!-- LEETCODE_TABLE_START -->
 | # | Title | Difficulty | Solved | Languages |
 | ---: | --- | --- | --- | --- |
+| 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | 2026-12-27 | [Java](java/0709_to_lower_case.java) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | 2026-12-27 | [Java](java/0242_valid_anagram.java) |
 | 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | 2026-12-27 | [Java](java/0383_ransom_note.java) |
 | 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | 2026-12-21 | [Java](java/0058_length_of_last_word.java) |

@@ -296,6 +296,27 @@
       }
     },
     {
+      "problemId": "742",
+      "frontendId": "709",
+      "title": "To Lower Case",
+      "titleSlug": "to-lower-case",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/to-lower-case/",
+      "lastSyncedAt": "2026-12-27T17:03:25.715Z",
+      "firstAcceptedDate": "2026-12-27",
+      "lastAcceptedDate": "2026-12-27",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0709_to_lower_case.java",
+          "lastAcceptedSourceId": "2226090558",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-27T17:03:25.715Z",
+          "firstAcceptedDate": "2026-12-27",
+          "lastAcceptedDate": "2026-12-27"
+        }
+      }
+    },
+    {
       "problemId": "745",
       "frontendId": "744",
       "title": "Find Smallest Letter Greater Than Target",
