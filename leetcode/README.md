@@ -3,6 +3,7 @@
 <!-- LEETCODE_TABLE_START -->
 | # | Title | Difficulty | Solved | Languages |
 | ---: | --- | --- | --- | --- |
+| 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | Easy | 2026-12-30 | [Java](java/0409_longest_palindrome.java) |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | 2026-12-30 | [Java](java/0014_longest_common_prefix.java) |
 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | Easy | 2026-12-27 | [Java](java/1832_check_if_the_sentence_is_pangram.java) |
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | 2026-12-27 | [Java](java/0771_jewels_and_stones.java) |

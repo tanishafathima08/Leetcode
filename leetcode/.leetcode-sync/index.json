@@ -296,6 +296,27 @@
       }
     },
     {
+      "problemId": "409",
+      "frontendId": "409",
+      "title": "Longest Palindrome",
+      "titleSlug": "longest-palindrome",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/longest-palindrome/",
+      "lastSyncedAt": "2026-12-30T15:28:07.032Z",
+      "firstAcceptedDate": "2026-12-30",
+      "lastAcceptedDate": "2026-12-30",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0409_longest_palindrome.java",
+          "lastAcceptedSourceId": "2228262685",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-30T15:28:07.032Z",
+          "firstAcceptedDate": "2026-12-30",
+          "lastAcceptedDate": "2026-12-30"
+        }
+      }
+    },
+    {
       "problemId": "485",
       "frontendId": "485",
       "title": "Max Consecutive Ones",
