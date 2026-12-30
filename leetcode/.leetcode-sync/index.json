@@ -65,6 +65,27 @@
       }
     },
     {
+      "problemId": "14",
+      "frontendId": "14",
+      "title": "Longest Common Prefix",
+      "titleSlug": "longest-common-prefix",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/longest-common-prefix/",
+      "lastSyncedAt": "2026-12-30T15:26:56.091Z",
+      "firstAcceptedDate": "2026-12-30",
+      "lastAcceptedDate": "2026-12-30",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0014_longest_common_prefix.java",
+          "lastAcceptedSourceId": "2228261921",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-30T15:26:56.091Z",
+          "firstAcceptedDate": "2026-12-30",
+          "lastAcceptedDate": "2026-12-30"
+        }
+      }
+    },
+    {
       "problemId": "33",
       "frontendId": "33",
       "title": "Search in Rotated Sorted Array",
