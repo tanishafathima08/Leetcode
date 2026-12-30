@@ -86,6 +86,27 @@
       }
     },
     {
+      "problemId": "28",
+      "frontendId": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "titleSlug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+      "lastSyncedAt": "2026-12-30T15:29:33.384Z",
+      "firstAcceptedDate": "2026-12-30",
+      "lastAcceptedDate": "2026-12-30",
+      "languages": {
+        "java": {
+          "solutionPath": "leetcode/java/0028_find_the_index_of_the_first_occurrence_in_a_string.java",
+          "lastAcceptedSourceId": "2228263656",
+          "solutionRevisionNumber": 1,
+          "lastSyncedAt": "2026-12-30T15:29:33.384Z",
+          "firstAcceptedDate": "2026-12-30",
+          "lastAcceptedDate": "2026-12-30"
+        }
+      }
+    },
+    {
       "problemId": "33",
       "frontendId": "33",
       "title": "Search in Rotated Sorted Array",
